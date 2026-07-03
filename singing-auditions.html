@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Singing Auditions</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#f5f5f5;
+    color:#333;
+    line-height:1.6;
+}
+
+header{
+    background:#8e24aa;
+    color:white;
+    padding:40px 20px;
+    text-align:center;
+}
+
+header h1{
+    font-size:42px;
+}
+
+header p{
+    margin-top:10px;
+    font-size:18px;
+}
+
+nav{
+    background:#6a1b9a;
+    padding:15px;
+    text-align:center;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:0 15px;
+    font-weight:bold;
+}
+
+.hero{
+    background:linear-gradient(rgba(0,0,0,.6),rgba(0,0,0,.6)),
+    url("https://images.unsplash.com/photo-1516280440614-37939bbacd81?auto=format&fit=crop&w=1600&q=80");
+    background-size:cover;
+    background-position:center;
+    color:white;
+    text-align:center;
+    padding:120px 20px;
+}
+
+.hero h2{
+    font-size:48px;
+    margin-bottom:20px;
+}
+
+.hero p{
+    font-size:20px;
+    margin-bottom:30px;
+}
+
+.btn{
+    display:inline-block;
+    padding:15px 30px;
+    background:#ff4081;
+    color:white;
+    text-decoration:none;
+    border-radius:5px;
+    font-size:18px;
+}
+
+section{
+    max-width:1100px;
+    margin:auto;
+    padding:60px 20px;
+}
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:white;
+    padding:25px;
+    border-radius:10px;
+    box-shadow:0 5px 15px rgba(0,0,0,.1);
+}
+
+.card h3{
+    color:#8e24aa;
+    margin-bottom:10px;
+}
+
+.form{
+    background:white;
+    padding:30px;
+    border-radius:10px;
+    box-shadow:0 5px 15px rgba(0,0,0,.1);
+}
+
+input, select, textarea{
+    width:100%;
+    padding:12px;
+    margin:10px 0;
+    border:1px solid #ccc;
+    border-radius:5px;
+}
+
+button{
+    background:#8e24aa;
+    color:white;
+    border:none;
+    padding:14px 30px;
+    cursor:pointer;
+    border-radius:5px;
+    font-size:16px;
+}
+
+footer{
+    background:#333;
+    color:white;
+    text-align:center;
+    padding:25px;
+}
+</style>
+
+</head>
+<body>
+
+<header>
+<h1>🎤 Singing Auditions</h1>
+<p>Show Your Talent. Inspire the World.</p>
+</header>
+
+<nav>
+<a href="#">Home</a>
+<a href="#">Auditions</a>
+<a href="#">Categories</a>
+<a href="#">Judges</a>
+<a href="#">Register</a>
+<a href="#">Contact</a>
+</nav>
+
+<section class="hero">
+<h2>Your Voice Matters</h2>
+<p>Register now for upcoming singing auditions and showcase your talent.</p>
+<a href="#register" class="btn">Apply Now</a>
+</section>
+
+<section>
+<h2 style="text-align:center;margin-bottom:40px;">Upcoming Auditions</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>Solo Singing</h3>
+<p>Perform your favorite song and impress our judges with your vocal skills.</p>
+</div>
+
+<div class="card">
+<h3>Duet Competition</h3>
+<p>Sing together with your partner and create unforgettable harmony.</p>
+</div>
+
+<div class="card">
+<h3>Kids Singing</h3>
+<p>A special category for young singers aged 6–15 years.</p>
+</div>
+
+<div class="card">
+<h3>Band Performances</h3>
+<p>Bring your band and perform live in front of industry experts.</p>
+</div>
+
+</div>
+</section>
+
+<section>
+<h2 style="text-align:center;margin-bottom:30px;">Why Join?</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>🏆 Win Exciting Prizes</h3>
+<p>Cash prizes, trophies, and certificates for top performers.</p>
+</div>
+
+<div class="card">
+<h3>🎵 Professional Judges</h3>
+<p>Receive valuable feedback from experienced music professionals.</p>
+</div>
+
+<div class="card">
+<h3>🌟 Get Recognized</h3>
+<p>Gain exposure and connect with music producers and talent scouts.</p>
+</div>
+
+</div>
+</section>
+
+<section id="register">
+<h2 style="text-align:center;margin-bottom:30px;">Audition Registration</h2>
+
+<div class="form">
+
+<form>
+
+<input type="text" placeholder="Full Name" required>
+
+<input type="email" placeholder="Email Address" required>
+
+<input type="tel" placeholder="Phone Number">
+
+<select>
+<option>Select Category</option>
+<option>Solo Singing</option>
+<option>Duet Singing</option>
+<option>Kids Singing</option>
+<option>Band Performance</option>
+</select>
+
+<textarea rows="5" placeholder="Tell us about your singing experience"></textarea>
+
+<button type="submit">Submit Application</button>
+
+</form>
+
+</div>
+</section>
+
+<footer>
+<p>&copy; 2026 Singing Auditions. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
